@@ -7,7 +7,7 @@ UMG(위젯 블루프린트)로 작업하다보면 특정 값이 바뀌는 거에
 
 ### Singleton
 
-UObject 같은 걸 씬 상관없이 계속 유지해서 쓰고 싶은데(싱글톤) 씬 넘어가면 자동으로 파괴돼기 때문에 그냥은 못 씁니다. 이 때 UObject의 경우 **(AttachToRoot)[https://docs.unrealengine.com/latest/INT/API/Runtime/CoreUObject/UObject/UObjectBaseUtility/AddToRoot/index.html]**를 쓰면 메모리 회수가 자동으로 되지 않습니다. 그래서 그냥 싱글톤 만들듯이 하고 만들어진 객체에 `AttachToRoot` 호출해주면 쉽게 싱글톤처럼 쓸 수있음. 물론 싱글톤 자체를 최대한 안 쓰는게 좋겠지만요
+UObject 같은 걸 씬 상관없이 계속 유지해서 쓰고 싶은데(싱글톤) 씬 넘어가면 자동으로 파괴돼기 때문에 그냥은 못 씁니다. 이 때 UObject의 경우 **[AttachToRoot](https://docs.unrealengine.com/latest/INT/API/Runtime/CoreUObject/UObject/UObjectBaseUtility/AddToRoot/index.html)** 를 쓰면 메모리 회수가 자동으로 되지 않습니다. 그래서 그냥 싱글톤 만들듯이 하고 만들어진 객체에 `AttachToRoot` 호출해주면 쉽게 싱글톤처럼 쓸 수있음. 물론 싱글톤 자체를 최대한 안 쓰는게 좋겠지만요
 
 ex)
 ```C++
