@@ -18,3 +18,5 @@
 [[Extending editor]]
 
 [[Profiling & Optimization]]
+
+[[Design Pattern]]
