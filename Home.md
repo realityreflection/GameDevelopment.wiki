@@ -22,3 +22,5 @@
 [[Profiling & Optimization]]
 
 [[Design Pattern]]
+
+[[Tips]]
