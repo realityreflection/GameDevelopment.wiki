@@ -17,16 +17,18 @@
 
 [Code Convention](https://docs.unrealengine.com/latest/INT/Programming/Development/CodingStandard/)
 
-[[Plugins]]
-
-[[Extending editor]]
-
 [[Profiling & Optimization]]
 
 [[Design Pattern]]
 
 [[Tips]]
 
+### Extending Engine
+
 [[Customization]]
+
+[[Plugins]]
+
+[[Extending editor]]
 
 ### Material
