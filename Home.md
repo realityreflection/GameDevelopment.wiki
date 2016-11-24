@@ -36,3 +36,7 @@
 ### VR
 
 [[Oculus]]
+
+## Team, Development Process
+
+[게임 디렉팅 튜토리얼](http://www.slideshare.net/iyooha/ss-69350767)
