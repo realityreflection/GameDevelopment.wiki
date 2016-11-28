@@ -30,36 +30,39 @@ UE4 내장된 사운드 모듈을 사용하면 강제로 오큘러스 헤드셋�
 
 [Oculus Document 링크](https://developer3.oculus.com/documentation/pcsdk/latest/concepts/dg-vr-audio/)
 
-`ERRCHECK(FMOD::System_Create(&sys));`
-`GUIDguid;`
-`ovr_GetAudioDeviceOutGuid(&guid);`
- 
-`intdriverCount=0;`
-`sys->getNumDrivers(&driverCount);`
- 
-`intdriver=0;`
-`while(driver<driverCount)`
-`{`
-        `charname[256]={0};`
-        `FMOD_GUIDfmodGuid={0};`
-        `sys->getDriverInfo(driver,name,256,&fmodGuid,nullptr,nullptr,nullptr);`
- 
-        `if(guid.Data1==fmodGuid.Data1&&`
-                `guid.Data2==fmodGuid.Data2&&`
-                `guid.Data3==fmodGuid.Data3&&`
-                `memcmp(guid.Data4,fmodGuid.Data4,8)==0)`
-        `{`
-            `break;`
-        `}`
+`
 
-       `++driver;`
-`}`
+ERRCHECK(FMOD::System_Create(&sys));
+GUIDguid;
+ovr_GetAudioDeviceOutGuid(&guid);
  
-`if(driver<driverCount)`
-`{`
-    `sys->setDriver(driver);`
-`}`
-`else`
-`{`
-`// error rift not connected`
-`}`
+intdriverCount=0;
+sys->getNumDrivers(&driverCount);
+ 
+intdriver=0;
+while(driver<driverCount)
+{
+        charname[256]={0};
+        FMOD_GUIDfmodGuid={0};
+        sys->getDriverInfo(driver,name,256,&fmodGuid,nullptr,nullptr,nullptr);
+ 
+        if(guid.Data1==fmodGuid.Data1&&
+                guid.Data2==fmodGuid.Data2&&
+                guid.Data3==fmodGuid.Data3&&
+                memcmp(guid.Data4,fmodGuid.Data4,8)==0)
+        {
+            break;
+        }
+
+       ++driver;
+}
+ 
+if(driver<driverCount)
+{
+    sys->setDriver(driver);
+}
+else
+{
+// error rift not connected
+}
+`
