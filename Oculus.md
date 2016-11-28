@@ -8,7 +8,7 @@
 오큘러스에서 지네들 Universal Menu 켰을 때 게임이 자동으로 정지되지 않는데, 이런 식으로 액터 구성해 넣으면 정지시킬 수 있음. 오큘러스 가이드라인에 있는 내용이라 준수해야됨(나중에 SDK 업데이트되면 퍼즈 자동으로 해주지 않을까?)
 
 
-### Oculus Touch Sample
+### Touch Sample
 
 [다운로드 링크 (Reality Reflection Google Drive, RR Member Only)](https://drive.google.com/open?id=0BxyXOpwaymNPQzJSaU9FaHU1WVk)
 
@@ -18,12 +18,13 @@
 - Touch/Hand 애니메이션이 모두 적용된 Blueprint가 필요한 사람
 - Oculus HMD와 Touch Controller를 처음 셋업해 보는 사람
 
-### Oculus Touch 움직임이 튐
+
+### Touch 움직임이 튐
 
 MotionController Component에서 Disable Low Latency Update를 체크해주면 문제가 해결된다.
 
 
-### Oculus Sound Output 정책
+### Sound Output 정책
 
 오큘러스 정책에 따라 System default output 설정을 무시하고 오큘러스 헤드셋으로 사운드가 나오도록 해야 한다.
 UE4 내장된 사운드 모듈을 사용하면 강제로 오큘러스 헤드셋으로 출력을 하지만 FMOD와 같은 외부 플러그인은 System default output으로 사운드를 출력하므로 강제로 오큘러스 헤드셋의 GUID를 가져와서 System default output을 변경해주는 코드를 추가해야 한다.
