@@ -14,3 +14,7 @@
 
 오큘러스에서 제공해준 Touch 예제입니다. Touch Launching Title 개발사에게만 제공해준 Confidential 자료입니다. Touch / Hand Asset의 애니메이션 동작과 Object를 Grab 하는 예제 코드가 포함되어 있습니다.
 
+대상
+- Touch/Hand 애니메이션이 모두 적용된 Blueprint가 필요한 사람
+- Oculus HMD와 Touch Controller를 처음 셋업해 보는 사람
+
