@@ -30,7 +30,7 @@ UE4 내장된 사운드 모듈을 사용하면 강제로 오큘러스 헤드셋�
 
 [Oculus Document 링크](https://developer3.oculus.com/documentation/pcsdk/latest/concepts/dg-vr-audio/)
 
-
+> 
 ERRCHECK(FMOD::System_Create(&sys));
 GUIDguid;
 ovr_GetAudioDeviceOutGuid(&guid);
@@ -64,3 +64,4 @@ else
 {
 // error rift not connected
 }
+> 
