@@ -10,7 +10,7 @@
 
 ### Oculus Touch Sample
 
-[다운로드 링크 (Reality Reflection Google Drive)](https://drive.google.com/open?id=0BxyXOpwaymNPQzJSaU9FaHU1WVk)
+[다운로드 링크 (Reality Reflection Google Drive, RR Member Only)](https://drive.google.com/open?id=0BxyXOpwaymNPQzJSaU9FaHU1WVk)
 
 오큘러스에서 제공해준 Touch 예제입니다. Touch Launching Title 개발사에게만 제공해준 Confidential 자료입니다. Touch / Hand Asset의 애니메이션 동작과 Object를 Grab 하는 예제 코드가 포함되어 있습니다.
 
