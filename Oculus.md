@@ -6,3 +6,11 @@
 ![screenshot](https://15254b2dcaab7f5478ab-24461f391e20b7336331d5789078af53.ssl.cf1.rackcdn.com/oculus.vanillacommunities.com/editor/y6/h5fpc1zpwioo.jpg)
 
 오큘러스에서 지네들 Universal Menu 켰을 때 게임이 자동으로 정지되지 않는데, 이런 식으로 액터 구성해 넣으면 정지시킬 수 있음. 오큘러스 가이드라인에 있는 내용이라 준수해야됨(나중에 SDK 업데이트되면 퍼즈 자동으로 해주지 않을까?)
+
+
+### Oculus Touch Sample
+
+[다운로드 링크 (Reality Reflection Google Drive)](https://drive.google.com/open?id=0BxyXOpwaymNPQzJSaU9FaHU1WVk)
+
+오큘러스에서 제공해준 Touch 예제입니다. Touch Launching Title 개발사에게만 제공해준 Confidential 자료입니다. Touch / Hand Asset의 애니메이션 동작과 Object를 Grab 하는 예제 코드가 포함되어 있습니다.
+
