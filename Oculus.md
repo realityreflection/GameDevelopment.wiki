@@ -20,49 +20,12 @@
 
 ### Oculus Touch 움직임이 튐
 
-MotionController
+MotionController Component에서 Disable Low Latency Update를 체크해주면 문제가 해결된다.
 
 
 ### Oculus Sound Output 정책
 
 오큘러스 정책에 따라 System default output 설정을 무시하고 오큘러스 헤드셋으로 사운드가 나오도록 해야 한다.
-UE4 내장된 사운드 모듈을 사용하면 강제로 오큘러스 헤드셋으로 출력을 하지만 FMOD와 같은 외부 플러그인은 System default output으로 사운드를 출력 한다.
+UE4 내장된 사운드 모듈을 사용하면 강제로 오큘러스 헤드셋으로 출력을 하지만 FMOD와 같은 외부 플러그인은 System default output으로 사운드를 출력하므로 강제로 오큘러스 헤드셋의 GUID를 가져와서 System default output을 변경해주는 코드를 추가해야 한다.
 
 [Oculus Document 링크](https://developer3.oculus.com/documentation/pcsdk/latest/concepts/dg-vr-audio/)
-
-`
-
-ERRCHECK(FMOD::System_Create(&sys));
-GUIDguid;
-ovr_GetAudioDeviceOutGuid(&guid);
- 
-intdriverCount=0;
-sys->getNumDrivers(&driverCount);
- 
-intdriver=0;
-while(driver<driverCount)
-{
-        charname[256]={0};
-        FMOD_GUIDfmodGuid={0};
-        sys->getDriverInfo(driver,name,256,&fmodGuid,nullptr,nullptr,nullptr);
- 
-        if(guid.Data1==fmodGuid.Data1&&
-                guid.Data2==fmodGuid.Data2&&
-                guid.Data3==fmodGuid.Data3&&
-                memcmp(guid.Data4,fmodGuid.Data4,8)==0)
-        {
-            break;
-        }
-
-       ++driver;
-}
- 
-if(driver<driverCount)
-{
-    sys->setDriver(driver);
-}
-else
-{
-// error rift not connected
-}
-`
