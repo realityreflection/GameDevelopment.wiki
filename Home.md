@@ -49,7 +49,7 @@
 
 ### Examples
 
-[[VR Bow & Arrow Tutorial]](https://forums.unrealengine.com/showthread.php?115831)
+[VR Bow & Arrow Tutorial](https://forums.unrealengine.com/showthread.php?115831)
 
 ## Team, Development Process
 
