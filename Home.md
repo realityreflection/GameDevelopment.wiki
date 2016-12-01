@@ -40,7 +40,7 @@
 
 [[FBX Import and Unreal Engine LightMap]]
 
-### 먀
+### AI
 
 [[AI]]
 
