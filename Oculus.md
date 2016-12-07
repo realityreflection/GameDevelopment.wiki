@@ -26,7 +26,16 @@ MotionController Component에서 Disable Low Latency Update를 체크해주면 �
 
 ### Sound Output 정책
 
-오큘러스 정책에 따라 System default output 설정을 무시하고 오큘러스 헤드셋으로 사운드가 나오도록 해야 한다.
-UE4 내장된 사운드 모듈을 사용하면 강제로 오큘러스 헤드셋으로 출력을 하지만 FMOD와 같은 외부 플러그인은 System default output으로 사운드를 출력하므로 강제로 오큘러스 헤드셋의 GUID를 가져와서 System default output을 변경해주는 코드를 추가해야 한다.
+오큘러스 정책에 따라 System default output 설정보다 Oculus App의 설정이 우선됨.
+(Oculus App, Gear Icon > Settings > Devices > Rift > VR Audio Output, and select “Windows Default”)
+FMOD와 같은 외부 플러그인은 System default output으로 사운드를 출력하므로 강제로 오큘러스 헤드셋의 GUID를 가져와서 System default output을 변경해주는 코드를 추가해야 한다.
+
+#include "ThirdParty/Oculus/LibOVR/LibOVR_1_0_0/include/OVR_CAPI_Audio.h"
+
+LibOVR의 Header를 Include 할 때, window.h 에서 정의한 UINT, DWORD 같은 타입의 에러가 발생하면 아래와 같이 사용해야 한다.
+
+#include "AllowWindowsPlatformTypes.h"
+#include "ThirdParty/Oculus/LibOVR/LibOVR_1_0_0/include/OVR_CAPI_Audio.h"
+#include "HideWindowsPlatformTypes.h"
 
 [Oculus Document 링크](https://developer3.oculus.com/documentation/pcsdk/latest/concepts/dg-vr-audio/)
