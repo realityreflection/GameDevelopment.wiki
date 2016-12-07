@@ -11,3 +11,14 @@
 ### 컴파일돼야하는데 이상하게 컴파일 안 될 때
 
 Binaries, Intermediate, Saved 폴더 싹 다 지우고 다시 빌드하면 될 때가 많습니다.
+
+
+### windows.h 에서 UINT, DWORD, ... 관련 에러가 발생 할 때
+
+LibOVR의 Header를 Include 할 때, window.h 에서 정의한 UINT, DWORD 같은 타입의 에러가 발생하면 아래와 같이 사용해야 한다.
+
+  #include "AllowWindowsPlatformTypes.h"
+
+  #include "xxx.h"
+
+  #include "HideWindowsPlatformTypes.h"
