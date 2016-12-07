@@ -40,4 +40,6 @@ LibOVR의 Header를 Include 할 때, window.h 에서 정의한 UINT, DWORD 같�
 
   #include "HideWindowsPlatformTypes.h"
 
+그리고 ovr_GetAudioDeviceOutGuid() 호출 전에 auto result = ::ovr_Initialize(nullptr); 초기화 해야 한다.
+
 [Oculus Document 링크](https://developer3.oculus.com/documentation/pcsdk/latest/concepts/dg-vr-audio/)
