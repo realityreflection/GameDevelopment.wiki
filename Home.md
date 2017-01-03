@@ -42,6 +42,8 @@
 
 [Outline Material](http://www.michalorzelek.com/blog/tutorial-creating-outline-effect-around-objects/)
 
+[Lowpoly Style Material](Lowpoly-style)
+
 ### AI
 
 [[AI]]
