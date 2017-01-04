@@ -49,17 +49,24 @@
 [[AI]]
 
 ### Character - 3D Tool
+
 [[Introduction]]
+
 [[Model]]
-[[Texture]
+
+[[Texture]]
+
 [[Rig]]
+
 [[Animation]]
 
 ### Character - UE4
-[[Export to UE4]]
-[[Animation]]
-[[Interaction]]
 
+[[Export to UE4]]
+
+[[Animation]]
+
+[[Interaction]]
 
 ### VR
 
