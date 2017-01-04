@@ -2,7 +2,9 @@
 게임 개발 관련 문서들 모음
 
 ## CI & Build Pipeline
-[빌드 관리 및 디버깅](https://docs.com/youyeong-cheon/5012)
+[빌드 관리 및 디버깅](https://docs.com/youyeong-cheon/5012)  
+[Jenkins Setting in Unreal](https://patricevignola.com/post/automation-jenkins-unreal)  
+[Jenkins 기본 설정 방법](http://www.slideshare.net/agebreak/ci-32339131)
 
 ## C++
 
