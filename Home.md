@@ -85,3 +85,5 @@
 ## Team, Development Process
 
 [게임 디렉팅 튜토리얼](http://www.slideshare.net/iyooha/ss-69350767)
+
+[Easy Git](https://docs.google.com/presentation/d/1bkRYK2vpTbeZnxFxpIfIBrXzjZc82e-bwiehtDsVD_8/edit?usp=sharing)
