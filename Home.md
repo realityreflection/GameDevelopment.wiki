@@ -4,7 +4,8 @@
 ## CI & Build Pipeline
 [빌드 관리 및 디버깅](https://docs.com/youyeong-cheon/5012)  
 [Jenkins Setting in Unreal](https://patricevignola.com/post/automation-jenkins-unreal)  
-[Jenkins 기본 설정 방법](http://www.slideshare.net/agebreak/ci-32339131)
+[Jenkins 기본 설정 방법](http://www.slideshare.net/agebreak/ci-32339131)  
+[UE4 커맨드 라인 빌드](https://wiki.unrealengine.com/How_to_package_your_game_with_commands)
 
 ## C++
 
