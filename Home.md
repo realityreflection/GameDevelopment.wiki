@@ -73,3 +73,17 @@
 
 [게임 디렉팅 튜토리얼](http://www.slideshare.net/iyooha/ss-69350767)  
 [Easy Git](https://docs.google.com/presentation/d/1bkRYK2vpTbeZnxFxpIfIBrXzjZc82e-bwiehtDsVD_8/edit?usp=sharing)
+
+## 기획
+
+### 게임 컨셉 기획서의 작성(by 김동은 님 페이스북)
+
+[1-1](https://www.facebook.com/photo.php?fbid=1254748184558024&set=a.209485649084288.54779.100000685635407&type=3&theater)  
+[1-2](https://www.facebook.com/whtdrgon/posts/1264993223533520?hc_location=ufi)  
+[1-3](https://www.facebook.com/whtdrgon/posts/1267649673267875?hc_location=ufi)  
+[2-1](https://www.facebook.com/whtdrgon/posts/1265723836793792?hc_location=ufi)  
+[2-2](https://www.facebook.com/whtdrgon/posts/1267689183263924?hc_location=ufi)  
+[2-3](https://www.facebook.com/whtdrgon/posts/1268592323173610?hc_location=ufi)  
+[3-1](https://www.facebook.com/whtdrgon/posts/1271326596233516?hc_location=ufi)  
+[3-2](https://www.facebook.com/whtdrgon/posts/1273139589385550?hc_location=ufi)  
+[3-3](https://www.facebook.com/whtdrgon/posts/1276628442369998)  
