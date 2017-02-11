@@ -29,7 +29,8 @@
 
 [[Customization]]  
 [[Plugins]]  
-[[Extending editor]]
+[[Extending editor]]  
+[[Extending Details panel]]
 
 ### Material
 
