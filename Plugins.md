@@ -7,3 +7,7 @@
 [An Introduction to UE4 Plugins](https://wiki.unrealengine.com/An_Introduction_to_UE4_Plugins)
 
 [Plugins](https://docs.unrealengine.com/latest/INT/Programming/Plugins/)
+
+### 주의 사항
+
+만들고 나서, 타 플러그인에서 사용할 API가 포함된 애들의 경우 XXX_API(XXX는 모듈 이름)를 앞에 붙여줘야 함. 이거 안 붙이면 external link error 발생
