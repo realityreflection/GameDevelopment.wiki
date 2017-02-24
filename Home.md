@@ -22,7 +22,7 @@
 [Crash Reporter](https://answers.unrealengine.com/questions/224517/game-crash-report.html) : 프로그램 죽었을 때 미니덤프 수집 세팅하기  
 
 ### Blueprint
-[Structure Set Member Variable]()
+[Structure Set Member Variable](https://github.com/realityreflection/GameDevelopment/wiki/Unreal4-Blueprint-Structure-Set-Member-Variables)
 
 ### Technique
 
