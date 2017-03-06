@@ -20,6 +20,7 @@
 [[Design Pattern]]  
 [[Tips]]  
 [Crash Reporter](https://answers.unrealengine.com/questions/224517/game-crash-report.html) : 프로그램 죽었을 때 미니덤프 수집 세팅하기  
+[이득우의 게임엔진 블로그](http://blog.dustinlee.me/) : 이득우님이 운영하는 블로그. UE4 관련 고퀄리티 한국어 강의 자료가 많음
 
 ### Blueprint
 [Structure Set Member Variable](https://github.com/realityreflection/GameDevelopment/wiki/Unreal4-Blueprint-Structure-Set-Member-Variables)
