@@ -42,8 +42,8 @@
 [[FBX Import and Unreal Engine LightMap]]  
 [Outline Material](http://www.michalorzelek.com/blog/tutorial-creating-outline-effect-around-objects/)  
 [Lowpoly Style Material](Lowpoly-style)
-[[Using Map in UE4]](Using Map in UE4)
-[[UMG render to static mesh]](UMG render to static mesh)
+[[Using Map in UE4]](Using-Map-in-UE4)
+[[UMG render to static mesh]](UMG-render-to-static-mesh)
 
 ### AI
 
