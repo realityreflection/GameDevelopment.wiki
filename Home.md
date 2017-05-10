@@ -76,6 +76,7 @@
 ### Multiplay
 
 [[GameLift]]
+[[Array-variable---Replicate-Notify]]
 
 ### Android
 
