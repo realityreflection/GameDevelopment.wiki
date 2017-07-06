@@ -77,17 +77,19 @@
 
 [[GameLift]]
 
-[Dedicate Server Build](https://www.youtube.com/watch?v=zSA8zUo8oCg&feature=youtu.be)
-
 [[Array-variable---Replicate-Notify]]
 
 ### Android
 
 [[Android]]
 
-### Examples
+### Useful Tutorials
 
 [VR Bow & Arrow Tutorial](https://forums.unrealengine.com/showthread.php?115831)
+
+[Voice Capture](https://www.youtube.com/watch?v=SaCNaDOkY7s)
+
+[Dedicate Server Build](https://www.youtube.com/watch?v=zSA8zUo8oCg&feature=youtu.be)
 
 ## Team, Development Process
 
