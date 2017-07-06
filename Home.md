@@ -77,6 +77,8 @@
 
 [[GameLift]]
 
+[Dedicate Server Build](https://www.youtube.com/watch?v=zSA8zUo8oCg&feature=youtu.be)
+
 [[Array-variable---Replicate-Notify]]
 
 ### Android
