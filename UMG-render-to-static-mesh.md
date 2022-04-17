@@ -1,4 +1,5 @@
-https://answers.unrealengine.com/questions/353532/rendering-a-umg-widget-on-a-static-mesh.html
+https://forums.unrealengine.com/t/rendering-a-umg-widget-on-a-static-mesh/342803/4
+
 
 return 으로 나온 terxture를 material parameter로 set 해주면 된다.
 
